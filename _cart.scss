@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.top-cart{
+    height: 400px;
+    background-image: url(img/topcart.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.heading-big{
+    color: rgb(255, 255, 255);
+margin-top: 127px;
+font-size: 64px;
+font-weight: 600;
+line-height: 70px;
+}
+
+.cart{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 32px;
+    margin-top: 64px;
+    margin-bottom: 64px;
+    
+    &__name-box{
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        padding-left: 3px;
+        padding-right: 27px;
+    }
+
+&__price{
+    color: rgb(5, 5, 5);
+font-size: 16px;
+font-weight: 500;
+line-height: 20px;
+}
+
+    &__item{
+    border-top: 0.5px solid rgb(202, 205, 216);
+    padding-top: 25px;
+    padding-bottom: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+&__left{
+    display: flex;
+    gap: 32px;
+    color: rgb(136, 136, 136);
+font-size: 14px;
+font-weight: 400;
+line-height: 17px;
+
+}
+
+&__info{
+    width: 276px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+&__tittle{
+    color: rgb(0, 0, 0);
+font-size: 24px;
+font-weight: 500;
+line-height: 29px;
+}
+
+&__link-box{
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 210%;
+    text-decoration-line: underline;
+    display: flex;
+    gap: 30px;
+}
+    
+&__form{
+        border-radius: 20px;
+        background: rgb(247, 246, 246);
+        
+        grid-column: span 4;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+
+        &__tittle-form{
+            color: rgb(0, 0, 0);
+font-size: 24px;
+font-weight: 700;
+line-height: 29px;
+padding-top: 42px;
+    padding-bottom: 35px;
+        }
+
+        &__input-form{
+    gap: 44px;
+    padding-bottom: 64px;
+    display: flex;
+    flex-direction: column;
+  
+  
+    }
+
+        &__form-input{
+            border: none;
+            background-color:transparent;
+            border-bottom: 1px solid rgb(202, 205, 216);
+            font-size: 14px;
+    font-weight: 400;
+    line-height: 17px;
+    width: 288px; 
+    font-family: Montserrat;
+           
+        }
+        ::placeholder{
+            color:black;
+           
+        }
+
+    &__content{
+        grid-column: span 8;   
+    }
+
+    &__input{
+        border-right: 1.6px solid rgb(202, 205, 216);
+        border-radius: 6px;
+background: rgb(247, 246, 246);
+width: 71px;
+height: 52.77px;
+color: rgb(0, 0, 0);
+font-size: 14px;
+font-weight: 600;
+line-height: 210%;
+letter-spacing: 0px;
+text-align: center;
+border: none;
+font-family: Poppins;
+    }
+
+&__button-box{
+    display: flex;
+    gap: 7px;
+    padding-top: 50px;
+}
+
+&__button{
+box-sizing: border-box;
+border: 1px solid rgb(0, 0, 0);
+border-radius: 50px;
+color: rgb(0, 0, 0);
+background-color: rgb(255, 255, 255);
+width: 200px;
+height: 37px;
+color: rgb(2, 2, 2);
+font-family: Montserrat;
+font-size: 14px;
+font-weight: 400;
+line-height: 17px;
+}
+}
+
+     .form__final-price{
+
+font-size: 24px;
+font-weight: 500;
+line-height: 29px;
+border: none;
+     }
+
+     .form__price{
+        font-size: 24px;
+font-weight: 400;
+line-height: 29px;
+    padding-bottom: 18px;
+     }
+
+    .form__button-order{
+        box-sizing: border-box;
+border: 1px solid rgb(4, 4, 4);
+border-radius: 20px;
+width: 290px;
+height: 41px;
+display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    }
+    
+    .form__price-final{
+        font-weight: 500;
+    }
+
+    .heading{
+        color: rgb(0, 0, 0);
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 59px;
+    }
+@import 'tablet';
+@import 'mobile';
